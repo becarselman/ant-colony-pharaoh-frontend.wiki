@@ -5,7 +5,7 @@
         setIsOpen(true)
     }
 
-    const closeModal() => {
+    const closeModal = () => {
         setIsOpen(false)
     }
     
